@@ -230,7 +230,7 @@ class BoardTileRecognizer {
  * nierozstrzygnięte, a nie automatycznie puste.
  */
 internal object BoardGlyphFilter {
-    private const val MIN_TILE_GLYPH_HEIGHT_RATIO = 0.30f
+    private const val MIN_TILE_GLYPH_HEIGHT_RATIO = 0.16f
 
     fun isTileSized(glyphHeight: Int, cellHeight: Int): Boolean {
         if (glyphHeight <= 0 || cellHeight <= 0) return false
