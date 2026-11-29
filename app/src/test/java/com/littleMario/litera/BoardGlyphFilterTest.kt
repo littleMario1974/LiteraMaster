@@ -12,8 +12,13 @@ class BoardGlyphFilterTest {
     }
 
     @Test
+    fun acceptsMediumSizedTileLetter() {
+        assertTrue(BoardGlyphFilter.isTileSized(glyphHeight = 20, cellHeight = 96))
+    }
+
+    @Test
     fun rejectsSmallPremiumMarking() {
-        assertFalse(BoardGlyphFilter.isTileSized(glyphHeight = 20, cellHeight = 96))
+        assertFalse(BoardGlyphFilter.isTileSized(glyphHeight = 12, cellHeight = 96))
     }
 
     @Test
